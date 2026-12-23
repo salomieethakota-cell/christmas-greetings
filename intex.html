@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Christmas Message of Love</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #174b39, #061d18 65%, #020e0b);
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px 15px;
+    overflow-x: hidden;
+    position: relative;
+}
+
+#confetti {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.card {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 700px;
+    padding: 48px 42px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.055);
+    border: 1px solid rgba(240, 205, 120, 0.55);
+    border-radius: 22px;
+    box-shadow: 0 0 45px rgba(0, 0, 0, 0.4),
+                inset 0 0 30px rgba(255, 255, 255, 0.025);
+    backdrop-filter: blur(10px);
+    animation: appear 1.5s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.top-decoration {
+    color: #f5d58b;
+    font-size: 27px;
+    letter-spacing: 12px;
+    margin-bottom: 18px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 5px #e9c36f; }
+    to { text-shadow: 0 0 20px #ffd978, 0 0 35px #d9a441; }
+}
+
+.small-heading {
+    color: #e8c77d;
+    font-size: 12px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(52px, 10vw, 82px);
+    font-weight: 400;
+    color: #f8d98f;
+    text-shadow: 0 0 18px rgba(255, 208, 113, 0.3);
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #fff0c9;
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.divider {
+    width: 100px;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #eac77c, transparent);
+    margin: 22px auto;
+}
+
+.message {
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 2;
+    color: #f3f0e8;
+    margin: 18px 0;
+}
+
+.message strong {
+    color: #f8d58a;
+    font-weight: 500;
+}
+
+.bible {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #e9cb88;
+    font-size: 14px;
+    margin-top: 22px;
+}
+
+.wishes {
+    font-family: 'Playfair Display', serif;
+    color: #f8d991;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-top: 28px;
+}
+
+.footer {
+    margin-top: 28px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #c6bda5;
+}
+
+.star {
+    position: absolute;
+    color: #f5d58b;
+    animation: twinkle 2s infinite alternate;
+}
+
+.star.one { top: 22px; left: 25px; }
+.star.two { top: 22px; right: 25px; }
+.star.three { bottom: 22px; left: 35px; }
+.star.four { bottom: 22px; right: 35px; }
+
+@keyframes twinkle {
+    from { opacity: 0.3; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1.3); }
+}
+
+@media (max-width: 600px) {
+    body { padding: 18px 12px; }
+
+    .card {
+        padding: 38px 21px;
+        border-radius: 18px;
+    }
+
+    .message {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .subtitle { font-size: 15px; }
+
+    .wishes { font-size: 17px; }
+
+    .small-heading {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="confetti"></canvas>
+
+<div class="card">
+
+    <span class="star one">✦</span>
+    <span class="star two">✧</span>
+    <span class="star three">✧</span>
+    <span class="star four">✦</span>
+
+    <div class="top-decoration">✧ ❄ ✧</div>
+
+    <div class="small-heading">A Season of Love & Hope</div>
+
+    <h1>Merry Christmas</h1>
+
+    <div class="subtitle">
+        Jesus is the Reason for the Season
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="message">
+
+        Christmas is the beautiful reminder of
+        <strong>God's greatest gift to the world.</strong>
+
+        <br><br>
+
+        As Scripture teaches us, it is only through
+        a holy sacrifice that humanity's sins are
+        forgiven and the doors to heaven can open.
+
+        <br><br>
+
+        He came into the world out of love,
+        lived a sinless life, and sacrificed Himself
+        on the cross so that humanity could be
+        forgiven and have eternal life.
+
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="wishes">
+        May this season bring joy to our hearts,<br>
+        peace to our homes,<br>
+        and hope to our lives.
+    </div>
+
+    <div class="bible">
+        "For God so loved the world..."<br>
+        — John 3:16
+    </div>
+
+    <div class="divider"></div>
+
+    <h1 style="font-size: 48px; margin-top: 10px;">
+        Merry Christmas!
+    </h1>
+
+    <div class="footer">
+        MAY HIS LOVE FILL YOUR LIFE
+    </div>
+
+</div>
+
+<script>
+const canvas = document.getElementById("confetti");
+const ctx = canvas.getContext("2d");
+
+let pieces = [];
+
+function resizeCanvas() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = window.innerWidth * dpr;
+    canvas.height = window.innerHeight * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+
+window.addEventListener("resize", resizeCanvas);
+resizeCanvas();
+
+const colors = [
+    "#f8d477", "#ffffff", "#c83232",
+    "#e5b84c", "#3bbd83", "#f5e6b5"
+];
+
+function createConfetti() {
+    for (let i = 0; i < 120; i++) {
+        pieces.push({
+            x: Math.random() * window.innerWidth,
+            y: Math.random() * -window.innerHeight,
+            size: Math.random() * 5 + 2,
+            speed: Math.random() * 2 + 1,
+            drift: Math.random() * 1.5 - 0.75,
+            rotation: Math.random() * 360,
+            spin: Math.random() * 5 - 2.5,
+            color: colors[Math.floor(Math.random() * colors.length)]
+        });
+    }
+}
+
+function animateConfetti() {
+    ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+
+    pieces.forEach((p) => {
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rotation * Math.PI / 180);
+
+        ctx.fillStyle = p.color;
+        ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 1.5);
+
+        ctx.restore();
+
+        p.y += p.speed;
+        p.x += p.drift;
+        p.rotation += p.spin;
+
+        if (p.y > window.innerHeight + 10) {
+            p.y = -10;
+            p.x = Math.random() * window.innerWidth;
+        }
+
+        if (p.x > window.innerWidth + 10) p.x = -10;
+        if (p.x < -10) p.x = window.innerWidth + 10;
+    });
+
+    requestAnimationFrame(animateConfetti);
+}
+
+createConfetti();
+animateConfetti();
+</script>
+
+</body>
+</html>
